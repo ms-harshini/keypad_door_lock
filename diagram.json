@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "author": "Harshu",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -150, "left": 20, "attrs": { "pins": "i2c" } },
+    { "type": "wokwi-membrane-keypad", "id": "keypad1", "top": -330, "left": 350, "attrs": {} },
+    { "type": "wokwi-led", "id": "ledG", "top": 230, "left": 330, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "ledR", "top": 230, "left": 400, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 200, "left": 290, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 200, "left": 360, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    ["uno:A4", "lcd1:SDA", "green", []],
+    ["uno:A5", "lcd1:SCL", "purple", []],
+    ["uno:5V", "lcd1:VCC", "red", []],
+    ["uno:GND.2", "lcd1:GND", "black", []],
+
+    ["uno:9", "keypad1:R1", "blue", []],
+    ["uno:8", "keypad1:R2", "blue", []],
+    ["uno:7", "keypad1:R3", "blue", []],
+    ["uno:6", "keypad1:R4", "blue", []],
+    ["uno:5", "keypad1:C1", "orange", []],
+    ["uno:4", "keypad1:C2", "orange", []],
+    ["uno:3", "keypad1:C3", "orange", []],
+    ["uno:2", "keypad1:C4", "orange", []],
+
+    ["uno:10", "r1:1", "green", []],
+    ["r1:2", "ledG:A", "green", []],
+    ["ledG:C", "uno:GND.1", "black", []],
+
+    ["uno:11", "r2:1", "red", []],
+    ["r2:2", "ledR:A", "red", []],
+    ["ledR:C", "uno:GND.1", "black", []]
+  ],
+  "dependencies": {}
+}
