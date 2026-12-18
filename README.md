@@ -1,25 +1,27 @@
-# Arduino Uno – Keypad-Based Access Control System 🔐
+# 🔐 Day 15/30 – Arduino Uno Keypad-Based Access Control System
 
 ## 📌 Project Overview
-This project demonstrates a keypad-based access control interface using an Arduino Uno. It integrates a 4×4 membrane keypad, an I2C LCD display, and two LEDs to create a basic security-system setup.
+As part of my #30DaysArduinoSeries, I built a Keypad-Based Access Control System using Arduino Uno.
 
-The project is developed and simulated entirely using **VS Code, PlatformIO and Wokwi**, without physical hardware.
+The project combines a 4×4 membrane keypad, an I2C LCD display and LED indicators to demonstrate a basic security access interface.
+
+The entire project was developed and simulated virtually using VS Code, PlatformIO and Wokwi.
 
 ## 🛠️ Components Used
 - Arduino Uno
 - 4×4 Membrane Keypad
-- 16×2 LCD Display (I2C)
-- Green LED – Access indication
-- Red LED – Denial indication
+- 16×2 I2C LCD Display
+- Green LED – Access Indicator
+- Red LED – Denial Indicator
 - 220Ω Resistors
 
-## 💻 Software & Tools
-- Visual Studio Code
-- PlatformIO IDE
-- Wokwi Simulator
-- Embedded C++ (Arduino Framework)
+## ⚙️ Working Principle
+1. The keypad serves as the user input interface.
+2. The LCD displays system information.
+3. The Arduino processes the keypad input.
+4. Green and red LEDs provide visual access-status indications.
 
-## 🔌 Hardware Connections
+## 🔌 Pin Configuration
 
 | Component | Arduino Uno Pin |
 |---|---|
@@ -30,31 +32,31 @@ The project is developed and simulated entirely using **VS Code, PlatformIO and 
 | Green LED | 10 |
 | Red LED | 11 |
 
-## ⚙️ Working Principle
-The system uses a keypad as an input interface and an LCD to display information. The two LEDs provide visual indicators for access status.
+## 💻 Technologies & Tools
+- Embedded C++
+- Arduino Framework
+- Visual Studio Code
+- PlatformIO IDE
+- Wokwi Simulator
 
-The actual authentication and password-handling behavior depends on the firmware implementation.
-
-## 🚀 Key Learning Outcomes
-- Keypad interfacing with Arduino Uno
+## 🎯 Key Learning Outcomes
+- Keypad interfacing
 - I2C communication
-- LCD interfacing
-- Digital input/output control
+- LCD display interfacing
+- Digital input/output operations
 - Embedded C++ programming
-- Circuit simulation using Wokwi
+- Virtual circuit design and simulation
 
-## ▶️ How to Run
-1. Clone or download this repository.
+## 🚀 How to Run
+1. Clone this repository.
 2. Open the project in VS Code.
-3. Install PlatformIO IDE.
-4. Open the project folder.
-5. Build the project using PlatformIO.
-6. Run the Wokwi simulation.
+3. Ensure PlatformIO IDE is installed.
+4. Build the project using PlatformIO.
+5. Launch the Wokwi simulation.
 
-## 🎯 Project Objective
-To explore embedded systems development through practical component interfacing, input handling and output control in a simulated environment.
+## 📚 Learning Experience
+This project helped me explore keypad interfacing, display communication and input-based embedded system design.
 
----
+**Day 15/30 – Learning by Building!**
 
-**Developed by:** Harshu  
-**#Arduino #EmbeddedSystems #PlatformIO #ESP32 #Wokwi #EmbeddedC #Electronics**
+#30DaysArduinoSeries #Arduino #EmbeddedSystems #PlatformIO #Wokwi #EmbeddedC #Electronics
